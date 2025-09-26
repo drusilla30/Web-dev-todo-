@@ -1,0 +1,24 @@
+li{
+    color: black !important;
+    font-size: 1rem;
+}   
+
+.task {
+    list-style: none;
+}
+
+/*flex container styling */
+
+.container{
+border: 4px solid black;
+padding:  2%;
+display:  flex;
+
+}
+.book-list {
+    border: 2px solid red;
+    padding: 2%;
+}
+
+
+
